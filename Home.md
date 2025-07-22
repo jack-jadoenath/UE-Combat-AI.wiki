@@ -1,4 +1,4 @@
-# Welcome to the UE-Combat-AI wiki!
+# Welcome to the Enemy Combat Systems wiki!
 
 ![image](https://github.com/user-attachments/assets/8f00c5b8-9798-4681-bd7c-7d0d1e9ea3bd)
 

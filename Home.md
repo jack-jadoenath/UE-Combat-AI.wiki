@@ -10,3 +10,5 @@ In short, the Combat AI allows you to:
 * Create Enemy Types using Data Assets and only one actor
 * Control enemy agression with a Token/Ticketing System
 * A wave manager that handles spawning enemies in waves on specific points
+
+Trailer : [https://youtu.be/-koxHAL5Zdg](https://youtu.be/-koxHAL5Zdg)
